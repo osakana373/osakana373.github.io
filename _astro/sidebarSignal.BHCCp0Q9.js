@@ -1,0 +1,1 @@
+import{f as e}from"./solid.BIrCYavL.js";var[t,n]=e(!1);function r(){n(e=>!e)}export{r as n,t};
